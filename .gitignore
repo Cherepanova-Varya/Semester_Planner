@@ -1,0 +1,10 @@
+out/
+BuildFiles/
+build/
+.vs/
+CMakeSettings.json
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
