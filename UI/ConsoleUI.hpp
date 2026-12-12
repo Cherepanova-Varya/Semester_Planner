@@ -47,7 +47,7 @@ private:
 			throw std::invalid_argument("Wrong type of event");
 		}
 
-		int id = manager.getNextId();
+		int id = manager.showNextId();
 		std::string name = safeStringInput("Enter the name: ");
 		std::string subject = safeStringInput("Enter the subject: ");
 		std::string date = safeStringInput("Enter the date (YYYY-MM-DD): ");

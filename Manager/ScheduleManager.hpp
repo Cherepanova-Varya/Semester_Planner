@@ -13,8 +13,8 @@ private:
 	int next_id = 1;
 
 public:
-	int getNextId() {
-		return next_id++;
+	int showNextId() {
+		return next_id;
 	}
 
 	void addEvent(std::unique_ptr<Event> event) {

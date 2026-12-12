@@ -34,6 +34,7 @@ public:
 			out << "\n";
 		}
 
+		out.close();
 		return true;
 	}
 
@@ -88,6 +89,7 @@ public:
 				continue;
 			}
 		}
+		in.close();
 		return loaded;
 	}
 };
